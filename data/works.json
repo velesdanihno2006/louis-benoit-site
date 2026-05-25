@@ -1,0 +1,98 @@
+[
+  {
+    "id": "work-1",
+    "title": "Торт «Версаль»",
+    "category": "Торты",
+    "imageUrl": "/images/tort-versailles.jpg",
+    "description": "Французская классика: ванильные коржи, крем-чиз и свежая клубника.",
+    "height": 420
+  },
+  {
+    "id": "work-2",
+    "title": "Капкейки «Парижское утро»",
+    "category": "Капкейки",
+    "imageUrl": "/images/kapkeyki-paris.jpg",
+    "description": "Нежные капкейки с малиновым центром и кремом.",
+    "height": 340
+  },
+  {
+    "id": "work-3",
+    "title": "Эклеры «Benoît»",
+    "category": "Пирожные",
+    "imageUrl": "/images/ekler-benoit.jpg",
+    "description": "Классические французские эклеры с заварным кремом.",
+    "height": 380
+  },
+  {
+    "id": "work-4",
+    "title": "Десерт «Французский поцелуй»",
+    "category": "Десерты",
+    "imageUrl": "/images/desert-french-kiss.jpg",
+    "description": "Изысканный муссовый десерт в стаканчике.",
+    "height": 450
+  },
+  {
+    "id": "work-5",
+    "title": "Торт «Луи Special»",
+    "category": "Торты",
+    "imageUrl": "/images/tort-louis-special.jpg",
+    "description": "Фисташковый бисквит с клубникой. Визитная карточка шефа.",
+    "height": 360
+  },
+  {
+    "id": "work-6",
+    "title": "Макарон «Парижская мечта»",
+    "category": "Десерты",
+    "imageUrl": "/images/macaron-paris.jpg",
+    "description": "Французские макарон с ванильным и шоколадным кремом.",
+    "height": 410
+  },
+  {
+    "id": "work-7",
+    "title": "Пирожные «Опера»",
+    "category": "Пирожные",
+    "imageUrl": "/images/pirozhnoye-opera.jpg",
+    "description": "Тонкие кофейные слои с шоколадным ганашом.",
+    "height": 320
+  },
+  {
+    "id": "work-8",
+    "title": "Десерт «Лионский лимон»",
+    "category": "Десерты",
+    "imageUrl": "/images/desert-lyon-lemon.jpg",
+    "description": "Лимонный тарт с меренгой и хрустящей основой.",
+    "height": 390
+  },
+  {
+    "id": "work-9",
+    "title": "Торт «Шоколадная симфония»",
+    "category": "Торты",
+    "imageUrl": "/images/tort-chocolate.jpg",
+    "description": "Брауни-торт с шоколадным ганашом и ягодами.",
+    "height": 470
+  },
+  {
+    "id": "work-10",
+    "title": "Тарт Татен",
+    "category": "Пирожные",
+    "imageUrl": "/images/tart-tatin.jpg",
+    "description": "Знаменитый французский перевёрнутый яблочный пирог.",
+    "height": 350
+  },
+  {
+    "id": "work-11",
+    "title": "Крем-брюле",
+    "category": "Десерты",
+    "imageUrl": "/images/creme-brulee.jpg",
+    "description": "Нежный ванильный заварной крем с хрустящей карамельной корочкой.",
+    "height": 430
+  },
+  {
+    "id": "work-12",
+    "title": "Павлова «Империаль»",
+    "category": "Десерты",
+    "imageUrl": "/images/pavlova-imperial.jpg",
+    "description": "Хрустящее безе с маскарпоне и свежими ягодами.",
+    "height": 370
+  }
+]

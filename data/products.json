@@ -1,0 +1,56 @@
+[
+  {
+    "id": "product-1",
+    "name": "Торт «Версаль»",
+    "category": "Торты",
+    "price": 3200,
+    "weight": "1 кг",
+    "imageUrl": "/images/tort-versailles.jpg",
+    "description": "Авторский торт с ванильным бисквитом и крем-чизом."
+  },
+  {
+    "id": "product-2",
+    "name": "Торт «Луи Special»",
+    "category": "Торты",
+    "price": 5800,
+    "weight": "2 кг",
+    "imageUrl": "/images/tort-louis-special.jpg",
+    "description": "Фисташковый бисквит с клубникой."
+  },
+  {
+    "id": "product-3",
+    "name": "Капкейки «Парижское утро»",
+    "category": "Капкейки",
+    "price": 2000,
+    "weight": "12 шт",
+    "imageUrl": "/images/kapkeyki-paris.jpg",
+    "description": "Нежные капкейки с малиновым центром."
+  },
+  {
+    "id": "product-4",
+    "name": "Эклеры «Benoît»",
+    "category": "Пирожные",
+    "price": 1800,
+    "weight": "6 шт",
+    "imageUrl": "/images/ekler-benoit.jpg",
+    "description": "Классические эклеры с заварным кремом."
+  },
+  {
+    "id": "product-5",
+    "name": "Десерт «Французский поцелуй»",
+    "category": "Десерты на вынос",
+    "price": 300,
+    "weight": "1 шт",
+    "imageUrl": "/images/desert-french-kiss.jpg",
+    "description": "Муссовый десерт в стаканчике."
+  },
+  {
+    "id": "product-6",
+    "name": "Павлова «Империаль»",
+    "category": "Десерты на вынос",
+    "price": 1650,
+    "weight": "650 г",
+    "imageUrl": "/images/pavlova-imperial.jpg",
+    "description": "Хрупкое безе с ягодами и кремом."
+  }
+]
